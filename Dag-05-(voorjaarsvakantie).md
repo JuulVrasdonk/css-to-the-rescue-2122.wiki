@@ -56,6 +56,8 @@ Ik moest ook vertellen wat de cubes moeten doen als de onderliggende cube niet i
  }
 ```
 
+
+## ```Pointer-events: none;``` wordt ```display: none;```
 Na het schrijven van deze code kwam ik erachter dat ```pointer-events: none;``` niet werkt.
 Omdat je dan weliswaar niet op de .second-row kan klikken maar de cubes zijn er wel. Dit 
 betekent dat je er dus ook niet doorheen kan klikken om zo de cubes in .first-row te kunnen 
