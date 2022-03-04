@@ -20,7 +20,7 @@ ziet waar hij of zij het blok neerzet. Als de gebruiker klikt moet de cube in kw
 Ik wist nog helemaal niets over 3d in CSS dus volgde ik [een tutorial van CSStricks.](https://css-tricks.com/simplifying-css-cubes-custom-properties/). Ik volgde de tutorial tot ik een beetje begreep hoe ik een cube kon maken. 
 In mijn HTML wilde ik dit eerst zo doen: 
 
-```CSS
+```HTML
 <div class="cube cube1">
       <input type="checkbox" class="top"></input>
       <input type="checkbox" class="right"></input>
@@ -32,9 +32,10 @@ In mijn HTML wilde ik dit eerst zo doen:
 ```
 Hierin zijn de inputs de verschillende zijden van een cube. Dit zorgde echter voor een probleempje. 
 Mijn cubes kwamen er hierdoor zo uit: 
-
-
 https://user-images.githubusercontent.com/56347630/156776067-2198ff88-b908-4e24-8a3c-a9f711d8392f.mov
+
+In de interactie-thema-sessie liet Vasilis zien dat je ook labels kan gebruiken om een checkbox te checken
+dit moet ik gaan gebruiken. 
 
 
 
