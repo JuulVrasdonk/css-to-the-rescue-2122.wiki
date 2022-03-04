@@ -62,6 +62,7 @@ De hele verplaatst ik op y-as op deze manier:
 }
 ```
 
+## ```pointer-events: none;```
 Deze ```.top-row``` zorgde er alleen wel voor dat ik de onderste rij niet meer aan kon klikken.
 Robert gaf me de tip om ```pointer-events: none;``` te gebruiken voor de ```.top-row```. En deze vervolgens uit te
 zetten als de ```.bottom-row``` gecheckt is. Dit werkt alleen niet helemaal lekker. Omdat je de cubes juist
