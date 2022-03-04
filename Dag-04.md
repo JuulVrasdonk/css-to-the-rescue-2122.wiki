@@ -13,7 +13,7 @@ om de inputs te checken. De code voor een cube zag er in mijn html nu zo uit:
 </div>
 ```
 
-##Cube 🧊 
+## Cube 🧊 
 Uit de tutorial die ik op dag 03 volgde had ik geleerd dat je zo een cube maakt:
 ```CSS 
   .cube label.top {
